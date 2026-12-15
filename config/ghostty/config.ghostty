@@ -1,0 +1,6 @@
+theme = datum (dark)
+font-family = JetBrainsMonoNL Nerd Font Mono
+window-padding-x = 4
+alpha-blending = linear-corrected
+font-thicken = true
+font-thicken-strength = 128

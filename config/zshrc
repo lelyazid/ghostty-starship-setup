@@ -1,0 +1,29 @@
+# Homebrew (Apple Silicon or Intel)
+if [[ -x /opt/homebrew/bin/brew ]]; then
+    eval "$(/opt/homebrew/bin/brew shellenv)"
+elif [[ -x /usr/local/bin/brew ]]; then
+    eval "$(/usr/local/bin/brew shellenv)"
+fi
+
+# Completions
+if type brew &>/dev/null; then
+    FPATH=$HOMEBREW_PREFIX/share/zsh-completions:$FPATH
+    autoload -Uz compinit
+    compinit
+fi
+
+# Prompt
+eval "$(starship init zsh)"
+
+# Suggestions
+source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+
+# Syntax highlighting
+source $HOMEBREW_PREFIX/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# Keep the same font weight for every token (defaults use bold for these)
+ZSH_HIGHLIGHT_STYLES[unknown-token]='fg=red'
+ZSH_HIGHLIGHT_STYLES[comment]='fg=8'
+# No underline on paths while typing
+ZSH_HIGHLIGHT_STYLES[path]='none'
+ZSH_HIGHLIGHT_STYLES[path_prefix]='none'
