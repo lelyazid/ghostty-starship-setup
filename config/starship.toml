@@ -50,7 +50,11 @@ format = '[ $symbol $branch ]($style)'
 
 [git_status]
 style = "bg:teal fg:crust"
-format = '[($all_status$ahead_behind )]($style)'
+format = '[$modified$untracked$deleted]($style)[$conflicted](bold fg:#b00020 bg:teal)'
+conflicted = "\\(!\\) "
+modified = "!${count} "
+deleted = "✘${count} "
+untracked = "?${count} "
 
 [cmd_duration]
 show_milliseconds = true
