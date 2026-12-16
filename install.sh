@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
-# Installs the terminal setup: Ghostty, the font, Starship and zsh plugins,
-# then symlinks the configs in ./config into place.
+# Installs the terminal setup, then symlinks the configs in ./config into place.
 set -euo pipefail
 cd "$(dirname "$0")"
 

@@ -1,7 +1,7 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
 # Catppuccin Powerline, trimmed so every arrow's colours are known without extra checks:
-# ╭─ user ▶ directory ▶ branch changes ▶ ··········  time
+# ╭─ user ▶ directory ▶ branch (changes) ▶ ·········· duration ◀ time
 # ╰─ (input)
 format = """
 [╭─](fg:overlay0)\
